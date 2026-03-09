@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/home/cristianoferreiradossantos/Documentos/Projetos/ONE - Alura Oracle/DesafioConversorMoedas/lib/gson-2.10.1-javadoc.jar",
+        "/home/cristianoferreiradossantos/Documentos/Projetos/ONE - Alura Oracle/DesafioConversorMoedas/lib/gson-2.13.2.jar"
+    ]
+}
